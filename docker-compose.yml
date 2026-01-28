@@ -1,0 +1,14 @@
+services:
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_USER: pmt
+      POSTGRES_PASSWORD: pmt
+      POSTGRES_DB: pmt
+    ports:
+      - "5432:5432"
+    volumes:
+      - pmt_pg:/var/lib/postgresql/data
+
+volumes:
+  pmt_pg:
